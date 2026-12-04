@@ -1,6 +1,6 @@
 # AI URL Shortener
 
-AI URL Shortener is a  URL-shortening product with an AI-assisted engineering workflow.
+AI URL Shortener is a URL-shortening product with an AI-assisted engineering workflow.
 The product can create and manage short links. The engineering side takes a written requirement,
 breaks it into work, produces reviewable engineering artifacts, runs checks on generated code, and
 waits for a human reviewer before a workflow is considered complete.
